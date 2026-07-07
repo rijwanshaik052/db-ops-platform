@@ -17,15 +17,16 @@ DB_LOG="$LOG_DIR/db_health.log"
 # Database Details
 
 DB_HOST="localhost"
-DB_PORT="5432"
+DB_PORT="5433"
 DB_USER="rijwan"
-DB_PASSWORD="password"
+DB_NAME="dbops"
+#DB_PASSWORD="password"
 
 # Monitoring Thresholds
 CPU_THRESHOLD=80
 MEMORY_THRESHOLD=80
 DISK_THRESHOLD=90
-
+ 
 # Date format
 
 TODAY=$(date +"%Y-%m-%d")
